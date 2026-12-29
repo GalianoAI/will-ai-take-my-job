@@ -93,6 +93,8 @@ body:not(.home) #side{left:20px;right:20px;top:66px;width:auto;bottom:auto}body:
 .lck{position:relative}.blr{filter:blur(6px);opacity:.75;pointer-events:none;user-select:none;-webkit-user-select:none}
 .lck .bt{position:absolute;left:50%;top:104px;transform:translateX(-50%);white-space:nowrap;font-size:20px;padding:15px 26px;box-shadow:0 0 0 12px rgba(255,253,245,.55)}
 #pi{display:block;width:100%;height:auto;border-radius:12px;margin:16px 0 18px}.pa{display:flex;flex-wrap:wrap;gap:10px}#ph{margin:14px 0 0}
+#cap i{text-wrap:balance}
+@media(min-aspect-ratio:1/1){#ts{grid-template-columns:1fr 1fr 1.45fr}}
 </style>
 </head>
 <body class="home">
@@ -112,6 +114,6 @@ body:not(.home) #side{left:20px;right:20px;top:66px;width:auto;bottom:auto}body:
 <dialog id="pc" aria-labelledby="pt"><button class="x" id="px">Close</button><h2 id="pt">Your picture is ready</h2><img id="pi" width="1200" height="675" alt="Picture with your job and your number"><div class="pa"><button class="bt" id="pb">Open X</button><a class="bt k" id="ps" download="my-job.png">Save picture</a></div><p id="ph" aria-live="polite"></p></dialog>
 <dialog id="ga" aria-labelledby="gt"><button class="x" id="gx">Close</button><div id="gb"></div></dialog>
 <script type="importmap">{"imports":{"three":"./three.module.min.js"}}</script>
-<script type="module" src="app.js?v=25"></script>
+<script type="module" src="app.js?v=26"></script>
 </body>
 </html>
