@@ -1,5 +1,5 @@
 // an endless office behind the search: every worker falls apart when the cursor comes near
-import * as THREE from 'three';
+import * as THREE from './three.module.min.js';
 export function office(R){
 const S=new THREE.Scene(),cam=new THREE.OrthographicCamera(-1,1,1,-1,1,900),PX=25,PZ=27,YAW=.62,PT=.62;
 S.add(new THREE.HemisphereLight(0xffffff,0xead9bb,2.2));const sun=new THREE.DirectionalLight(0xfff6e6,2.3);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.radius=4;sun.shadow.bias=-.0008;sun.shadow.normalBias=.12;sun.position.set(-120,190,110);S.add(sun,sun.target);

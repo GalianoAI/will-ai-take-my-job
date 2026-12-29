@@ -1,4 +1,4 @@
-import * as THREE from 'three';import {office} from './office.js?v=1';import {ALI,SAY} from './words.js?v=1';
+import * as THREE from './three.module.min.js';import {office} from './office.js?v=2';import {ALI,SAY} from './words.js?v=1';
 // GATE: 'link' = paste the link of any X post, then follow ME. 'quote' = quote POST and paste the link of the quote. '0' = no window at all.
 // POST: the link of the X post about this site. Fill it in right after publishing the post.
 const GATE=new URLSearchParams(location.search).get('gate')||'link',ME='Gal1an0',POST='';
